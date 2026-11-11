@@ -15,7 +15,7 @@ A dealership loses a sale in the first minutes. A customer asks about a bike on 
 1. A lead arrives from WhatsApp, Instagram, Meta Lead Ads, the website or a spreadsheet import.
 2. An AI agent greets the customer, works out whether they want sales, service or parts, and qualifies them.
 3. The agent can book a visit and collect a financing form.
-4. It hands off to a person with a summary of the conversation, and the lead enters the right pipeline stage with an owner.
+4. It hands off to a person with a summary of the conversation, and the lead enters the right pipeline stage with an owner. Each store can create its own pipelines, and the agent picks the pipeline from what the customer is interested in.
 5. The salesperson continues in the same inbox, on the official WhatsApp API.
 6. After the sale, a separate after-sales pipeline keeps the relationship going.
 
