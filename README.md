@@ -19,7 +19,7 @@ A dealership loses a sale in the first minutes. A customer asks about a bike on 
 5. The salesperson continues in the same inbox, on the official WhatsApp API.
 6. After the sale, a separate after-sales pipeline keeps the relationship going.
 
-Around that flow there are automations, broadcasts with opt-out, a calendar, a catalog, financing simulations, subscription billing and invoicing.
+Around that flow there are automations, broadcasts with opt-out sent in batches within the number's daily limit, message reminders, a calendar, a catalog, financing simulations, subscription billing and invoicing.
 
 ## Results
 

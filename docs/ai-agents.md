@@ -16,6 +16,12 @@ The hardest part of a sales agent is knowing when to stop. When the agent hands 
 
 We also delay lead ownership on numbers with an AI. A lead has no owner while the agent is working, and the agent assigns one at handoff. A safety net assigns an owner if the conversation goes quiet, so nobody falls through.
 
+## Reading what already happened
+
+A customer often talks to a salesperson before the agent steps in again. So the agent reads the last messages between the customer and the store, including replies a salesperson typed by hand and what an automation or broadcast sent. It doesn't restart the greeting or contradict a person. It also knows which ad the customer clicked to start the chat, and uses it in the conversation and in the handoff summary.
+
+When someone from the store's team writes to the agent, their number is tagged as internal. The agent doesn't treat them as a customer, and they stay out of pipelines, automations and reports.
+
 ## Keeping behavior reliable
 
 **Fix the engine, not the store's prompt.** Stores customize their prompts. When an audit of more than 1,200 conversations found the same mistakes across stores, we stopped patching prompts one by one. Behavior rules that apply everywhere live in the engine, and a store's prompt can't turn them off.
