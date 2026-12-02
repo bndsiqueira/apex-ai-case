@@ -12,12 +12,16 @@ A dealership loses a sale in the first minutes. A customer asks about a bike on 
 
 ## What the product does
 
-1. A lead arrives from WhatsApp, Instagram, Meta Lead Ads, the website or a spreadsheet import.
+1. A lead arrives from WhatsApp, Instagram, Meta Lead Ads, TikTok Lead Ads, the website or a spreadsheet import.
 2. An AI agent greets the customer, works out whether they want sales, service or parts, and qualifies them.
 3. The agent can book a visit and collect a financing form.
 4. It hands off to a person with a summary of the conversation, and the lead enters the right pipeline stage with an owner. Each store can create its own pipelines, and the agent picks the pipeline from what the customer is interested in.
 5. The salesperson continues in the same inbox, on the official WhatsApp API.
 6. After the sale, a separate after-sales pipeline keeps the relationship going.
+
+A second kind of agent works outbound. It talks to companies the business has already contacted, follows up, and closes each conversation with a booked meeting or a clear outcome.
+
+Everything an agent tells someone on the team by WhatsApp is also kept in a notification center inside the product, so nothing gets lost in a phone.
 
 Around that flow there are automations, broadcasts with opt-out sent in batches within the number's daily limit, message reminders, a calendar, a catalog, financing simulations, subscription billing and invoicing.
 
@@ -33,13 +37,13 @@ At a Yamaha dealership group that runs the AI on WhatsApp:
 
 ## Size of the system
 
-Counted in November 2026.
+Counted in production in December 2026.
 
 | | |
 | --- | --- |
-| Lambda functions | 80+ |
+| Lambda functions | 90 |
 | CloudFormation stacks | about 30, across 9 CDK apps |
-| Database migrations | 200+ |
+| Database migrations | 250+ |
 | Database tables | 100+ |
 | Commits on the development branch | 4,700+ |
 | Written design specs | 190+ |
