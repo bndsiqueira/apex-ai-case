@@ -12,11 +12,11 @@ A dealership loses a sale in the first minutes. A customer asks about a bike on 
 
 ## What the product does
 
-1. A lead arrives from WhatsApp, Instagram, Meta Lead Ads, TikTok Lead Ads, the website or a spreadsheet import.
-2. An AI agent greets the customer, works out whether they want sales, service or parts, and qualifies them.
+1. A lead arrives from WhatsApp, Instagram (several accounts per store), Meta Lead Ads, TikTok Lead Ads, the website or a spreadsheet import.
+2. An AI agent greets the customer, works out whether they want sales, service or parts, and qualifies them. When a business has several stores and the customer hasn't said which one, the agent asks instead of guessing.
 3. The agent can book a visit and collect a financing form.
 4. It hands off to a person with a summary of the conversation, and the lead enters the right pipeline stage with an owner. Each store can create its own pipelines, and the agent picks the pipeline from what the customer is interested in.
-5. The salesperson continues in the same inbox, on the official WhatsApp API.
+5. The salesperson continues in the same inbox, on the official WhatsApp API. Each salesperson sees only the customers they own, and customers without an owner stay with the manager. Once someone from the store writes to the customer after the handoff, the lead shows as attended.
 6. After the sale, a separate after-sales pipeline keeps the relationship going.
 
 A second kind of agent works outbound. It talks to companies the business has already contacted, follows up, and closes each conversation with a booked meeting or a clear outcome.
@@ -46,7 +46,7 @@ Counted in production in December 2026.
 | Database migrations | 250+ |
 | Database tables | 100+ |
 | Commits on the development branch | 4,700+ |
-| Written design specs | 190+ |
+| Written design specs | 230+ |
 
 ## Stack
 
