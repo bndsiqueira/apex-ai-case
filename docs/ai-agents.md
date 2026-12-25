@@ -14,6 +14,8 @@ A store can run several pre-sales agents, each with its own persona and number. 
 
 The hardest part of a sales agent is knowing when to stop. When the agent hands off, it picks the owner, writes a summary, moves the lead to the right stage and applies a tag. The salesperson starts with context.
 
+Showing interest isn't enough to hand off. By default, a customer who writes "I want to buy" still goes through the qualifying questions, so the salesperson gets a lead they can work with. Someone who wants to close the deal, complains or asks for a person goes to a person right away.
+
 We also delay lead ownership on numbers with an AI. A lead has no owner while the agent is working, and the agent assigns one at handoff. A safety net assigns an owner if the conversation goes quiet, so nobody falls through.
 
 ## Reading what already happened
@@ -22,11 +24,19 @@ A customer often talks to a salesperson before the agent steps in again. So the 
 
 When someone from the store's team writes to the agent, their number is tagged as internal. The agent doesn't treat them as a customer, and they stay out of pipelines, automations and reports.
 
+## Voice notes and photos
+
+Customers send voice notes and photos on WhatsApp and on Instagram Direct. The agent turns both into text before it answers.
+
+Vehicle names are easy to mishear, so the transcription gets a list of names to expect. The list follows the type of store. With a list of motorcycles only, recordings about cars came back with motorcycle names. When the agent can't understand a voice note, it says so and asks the customer to type or send it again.
+
 ## Keeping behavior reliable
 
 **Fix the engine, not the store's prompt.** Stores customize their prompts. When an audit of more than 1,200 conversations found the same mistakes across stores, we stopped patching prompts one by one. Behavior rules that apply everywhere live in the engine, and a store's prompt can't turn them off.
 
 **Keep the simulator honest.** Stores test their agent in a simulator. Tests check that the simulator and the production engine apply the same rules. Otherwise the simulator approves what production gets wrong.
+
+**Retry before going silent.** If the model provider fails in the middle of a reply, the engine checks the conversation again and retries up to four times. If every attempt fails, an alarm goes off.
 
 **Follow up with rules.** If a customer goes quiet, the agent follows a schedule the store configures. It stops when a person joins the conversation, and it only writes during service hours.
 
